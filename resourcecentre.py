@@ -98,7 +98,7 @@ def go():
                     if i[0] == tag:
                         if i[2] == "Yes":
                             i[2] = "No"
-                            i[3] = d
+                            i[3] = due_date
                             print("Camera", tag, "loaned out.")
             elif item_type  == 2:
                 for i in laptops:
@@ -151,8 +151,7 @@ def go():
     print("Good bye.")
 
 
-def tag_unused():
-    return "___never___"
+
 
 
 go()
